@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bostonwalkintub.com/sitemap.xml
